@@ -1,5 +1,12 @@
 # Circuit photo attribution
 
+`abu-dhabi-grand-prix.jpg` shows the Abu Dhabi Corniche skyline across the
+waterfront. The photograph is by giggel, downloaded at 1280 px from
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_-_Corniche_%E2%80%93_Skyline_-_%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_-_%D8%A7%D9%84%D8%A3%D9%81%D9%82_-_panoramio_%284%29.jpg).
+
+Licensed under [Creative Commons Attribution 3.0 Unported](https://creativecommons.org/licenses/by/3.0/).
+The website crops the image through CSS.
+
 `qatar-grand-prix.jpg` shows Doha's illuminated skyline across the bay at
 night. The photograph is by
 [Francesco Bini](https://commons.wikimedia.org/wiki/User:Sailko), downloaded at
