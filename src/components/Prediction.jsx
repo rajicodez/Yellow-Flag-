@@ -107,6 +107,15 @@ const QATAR_PHOTO = {
   objectPosition: 'center 54%',
 };
 
+const ABU_DHABI_PHOTO = {
+  src: '/images/circuits/abu-dhabi-grand-prix.jpg',
+  alt: 'Abu Dhabi Corniche skyline seen across the waterfront',
+  credit: 'giggel / Wikimedia Commons',
+  sourceUrl: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_-_Corniche_%E2%80%93_Skyline_-_%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_-_%D8%A7%D9%84%D8%A3%D9%81%D9%82_-_panoramio_%284%29.jpg',
+  license: 'CC BY 3.0',
+  objectPosition: 'center 58%',
+};
+
 const CIRCUIT_PHOTOS = {
   'dutch-grand-prix': ZANDVOORT_PHOTO,
   '2026-dutch-grand-prix': ZANDVOORT_PHOTO,
@@ -168,6 +177,14 @@ const CIRCUIT_PHOTOS = {
   '2026-qatar': QATAR_PHOTO,
   lusail: QATAR_PHOTO,
   '2026-lusail': QATAR_PHOTO,
+  'abu-dhabi-grand-prix': ABU_DHABI_PHOTO,
+  '2026-abu-dhabi-grand-prix': ABU_DHABI_PHOTO,
+  'abu-dhabi-gp': ABU_DHABI_PHOTO,
+  '2026-abu-dhabi-gp': ABU_DHABI_PHOTO,
+  'abu-dhabi': ABU_DHABI_PHOTO,
+  '2026-abu-dhabi': ABU_DHABI_PHOTO,
+  'yas-marina': ABU_DHABI_PHOTO,
+  '2026-yas-marina': ABU_DHABI_PHOTO,
 };
 
 function getCircuitPhoto(race) {
@@ -204,6 +221,9 @@ function getCircuitPhoto(race) {
   }
   if (/qatar/i.test(race.race_name ?? '') || /lusail/i.test(race.circuit_name ?? '')) {
     return QATAR_PHOTO;
+  }
+  if (/abu dhabi/i.test(race.race_name ?? '') || /yas marina/i.test(race.circuit_name ?? '')) {
+    return ABU_DHABI_PHOTO;
   }
   return CIRCUIT_PHOTOS[race.slug] ?? null;
 }
